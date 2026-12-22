@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fuser",
+  "version": "1.0.0",
+  "description": "Create AI images, video, audio and 3D on your Fuser canvas.",
+  "author": {
+    "name": "Fuser",
+    "email": "support@fuser.studio",
+    "url": "https://fuser.studio"
+  },
+  "homepage": "https://docs.fuser.studio/docs/mcp",
+  "repository": "https://github.com/fuserstudio/fuser-mcp",
+  "license": "MIT",
+  "keywords": ["fuser", "image generation", "video generation", "audio", "3d", "canvas"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "fuser": { "trust": "untrusted" }
+      }
+    }
+  }
+}
